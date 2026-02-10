@@ -1,0 +1,28 @@
+# DevOps Beautifier - Git Ignore
+
+# Chrome Extension
+*.crx
+*.pem
+
+# Development
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+
+# Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Temporary
+*.tmp
+*.bak
+
+# BMAD artifacts (optional - uncomment if you don't want to track planning docs)
+# _bmad-output/

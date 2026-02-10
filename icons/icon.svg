@@ -1,0 +1,15 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="#A8E6CF"/>
+  
+  <!-- Palette symbol -->
+  <circle cx="45" cy="50" r="12" fill="#FFB3BA"/>
+  <circle cx="83" cy="50" r="12" fill="#FFFACD"/>
+  <circle cx="64" cy="78" r="12" fill="#BAFFC9"/>
+  
+  <!-- Magic wand -->
+  <line x1="90" y1="38" x2="105" y2="23" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="107" cy="21" r="3" fill="white"/>
+  <circle cx="92" cy="36" r="2" fill="white"/>
+  <circle cx="100" cy="28" r="2" fill="white"/>
+</svg>

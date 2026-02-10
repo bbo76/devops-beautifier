@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Beautifier - Options</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <h1>DevOps Beautifier</h1>
+      <p class="subtitle">Transform Azure DevOps colors into beautiful pastels</p>
+    </header>
+
+    <!-- Main Controls -->
+    <section class="main-controls">
+      <div class="toggle-container">
+        <label class="toggle-label">
+          <span class="toggle-text">Pastelize</span>
+          <div class="toggle-switch-wrapper">
+            <input type="checkbox" id="pastelizeToggle" class="toggle-input" checked>
+            <span class="toggle-slider"></span>
+          </div>
+        </label>
+        <p class="toggle-description">Automatically apply beautiful pastel colors to your taskboard</p>
+      </div>
+      
+      <div id="statusMessage" class="status-message"></div>
+    </section>
+
+    <!-- Color List -->
+    <section class="color-list-section">
+      <h2>Detected Colors (<span id="colorCount">0</span>)</h2>
+      <div id="colorList" class="color-list">
+        <p class="empty-state">Colors will be auto-detected from your Azure DevOps taskboard</p>
+      </div>
+    </section>
+
+    <!-- Advanced Settings (Collapsible) -->
+    <section class="advanced-section">
+      <button class="collapsible-header" id="advancedToggle">
+        <span class="collapsible-icon">▶</span>
+        <span>Advanced Settings</span>
+      </button>
+      <div class="collapsible-content" id="advancedContent">
+        <p class="advanced-description">Manually adjust individual colors</p>
+        <div id="advancedColorList" class="advanced-color-list">
+          <p class="empty-state">No colors detected yet</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Save Button -->
+    <div class="actions">
+      <button id="saveButton" class="btn btn-primary">
+        <span class="btn-icon">💾</span>
+        Save Changes
+      </button>
+      <button id="resetButton" class="btn btn-danger">
+        <span class="btn-icon">🔄</span>
+        Reset All
+      </button>
+    </div>
+  </div>
+
+  <script src="utils.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
